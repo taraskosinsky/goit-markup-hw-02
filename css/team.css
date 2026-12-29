@@ -2,6 +2,7 @@
   background-color: #f4f4fd;
 }
 .team-title {
+  text-align: center;
 }
 
 .team-list {
@@ -12,6 +13,7 @@
 .team-img {
 }
 .team-subtitle {
+  text-align: center;
 }
 .team-text {
   text-align: center;
