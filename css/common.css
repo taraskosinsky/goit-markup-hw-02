@@ -1,0 +1,59 @@
+body {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  color: #434455;
+  background-color: #fff;
+}
+
+/* скидаємо маркери для списків */
+ol,
+ul {
+  list-style-type: none;
+}
+
+/* скидаємо підкреслення для посилань, успадковуємо колір */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+/* додати кнопкам cursor-руку при наведенні на кнопку */
+button {
+  cursor: pointer;
+}
+
+/* перевизначаємо фонт-стайл з італік (визначено браузером) на нормал */
+address {
+  font-style: normal;
+}
+
+.accent {
+  color: #4d5ae5;
+}
+
+.logo {
+  font-family: 'Raleway', sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 1.33;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.section-title {
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 1.11;
+  text-align: center;
+  color: #2e2f42;
+}
+
+.section-subtitle {
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 1.2;
+  text-align: center;
+  color: #2e2f42;
+}
